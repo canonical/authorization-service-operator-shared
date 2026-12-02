@@ -7,9 +7,13 @@ on:
     branches:
       - "main"
       - "release-**"
+    paths-ignore:
+      - "openspec/**"
   pull_request:
     branches:
       - "*"
+    paths-ignore:
+      - "openspec/**"
 
 jobs:
   linting:
