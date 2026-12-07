@@ -27,6 +27,13 @@ from .observability import (
 )
 from .openfga import OpenFGAConfig, OpenFGAModelData, OpenFGARelationHandler
 from .peer import PeerData
+from .public_info import (
+    AuthorizationServicePublicInfo,
+    AuthorizationServicePublicInfoProvider,
+    AuthorizationServicePublicInfoReadyEvent,
+    AuthorizationServicePublicInfoRemovedEvent,
+    AuthorizationServicePublicInfoRequirer,
+)
 from .services import PebbleService, WorkloadService
 from .sts import StsConfig, STSRelationHandler
 from .utils import container_connectivity, integration_existence, leader_unit
@@ -36,6 +43,11 @@ __all__ = [
     "AuthorizationServiceInfo",
     "AuthorizationServiceInfoProvider",
     "AuthorizationServiceInfoRequirer",
+    "AuthorizationServicePublicInfo",
+    "AuthorizationServicePublicInfoProvider",
+    "AuthorizationServicePublicInfoReadyEvent",
+    "AuthorizationServicePublicInfoRemovedEvent",
+    "AuthorizationServicePublicInfoRequirer",
     "CharmConfig",
     "CommandLine",
     "ConfigError",

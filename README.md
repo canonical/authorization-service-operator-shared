@@ -19,6 +19,7 @@ src/authorization_service_operator_shared/
 ├── observability.py    # MetricsRelationHandler, GrafanaDashboardHandler, & TracingConfig
 ├── openfga.py          # OpenFGAConfig, OpenFGAModelData, & OpenFGARelationHandler
 ├── peer.py             # PeerData accessor for peer relation app databags
+├── public_info.py      # AuthorizationServicePublicInfo, AuthorizationServicePublicInfoProvider, & AuthorizationServicePublicInfoRequirer (authorization-service-public-info relation)
 ├── services.py         # PebbleService & WorkloadService managers
 ├── sts.py              # StsConfig & STSRelationHandler
 ├── utils.py            # Utilities (leader_unit, container_connectivity, integration_existence)
@@ -34,6 +35,9 @@ from authorization_service_operator_shared import (
     AuthorizationServiceInfo,
     AuthorizationServiceInfoProvider,
     AuthorizationServiceInfoRequirer,
+    AuthorizationServicePublicInfo,
+    AuthorizationServicePublicInfoProvider,
+    AuthorizationServicePublicInfoRequirer,
     DatabaseConfig,
     DatabaseRelationHandler,
     KafkaRelationHandler,
